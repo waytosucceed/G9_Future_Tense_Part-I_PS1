@@ -1,0 +1,183 @@
+{
+  "heading": "G9NL_Future Tense Part 1(MCQs)",
+  "topics": [
+    {
+      "heading": "Future Tense Part 1",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": ["Which sentence correctly uses the simple future tense?"],
+    "options": [
+      { "text": "He will completes the task tomorrow." },
+      { "text": "He will complete the task tomorrow." },
+      { "text": "He will completing the task tomorrow." },
+      { "text": "He will completed the task tomorrow." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which sentence correctly uses the future continuous tense?"],
+    "options": [
+      { "text": "They will be preparing dinner at 8 PM." },
+      { "text": "They will be prepare dinner at 8 PM." },
+      { "text": "They will preparing dinner at 8 PM." },
+      { "text": "They will prepared dinner at 8 PM." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Fill in the Blank:<br><b><i>The train ______ arrive at the station at 6 PM.</i></b>"],
+    "options": [
+      { "text": "will" },
+      { "text": "will be" },
+      { "text": "will being" },
+      { "text": "were" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Fill in the blank:<br><b><i>At this time next week, she ______ studying for her exams.</i></b>"],
+    "options": [
+      { "text": "will" },
+      { "text": "will be" },
+      { "text": "will being" },
+      { "text": "was" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["The sentence below contains an error.<br><b><i>\"She will be sing in the concert tomorrow.\"</i><br>Which option correctly fixes the sentence?</b>"],
+    "options": [
+      { "text": "She will be singing in the concert tomorrow." },
+      { "text": "She will singing in the concert tomorrow." },
+      { "text": "She will singed in the concert tomorrow." },
+      { "text": "She will sang in the concert tomorrow." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["The sentence below contains an error.<br><b><i>\"They will not be watch the movie tonight.\"</i><br>Which option correctly fixes the sentence?</b>"],
+    "options": [
+      { "text": "They will not be watched the movie tonight." },
+      { "text": "They will not be watching the movie tonight." },
+      { "text": "They will not watching the movie tonight." },
+      { "text": "They would not be watched the movie tonight." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which sentence does NOT use the future continuous tense?"],
+    "options": [
+      { "text": "She will be reading a novel tonight." },
+      { "text": "They will be travelling tomorrow morning." },
+      { "text": "He will be waiting outside the building." },
+      { "text": "She will write the report tomorrow." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which sentence does NOT use the simple future tense?"],
+    "options": [
+      { "text": "I will visit my friend tomorrow." },
+      { "text": "She will complete the task soon." },
+      { "text": "They will start the meeting at noon." },
+      { "text": "I will be preparing dinner at 7 PM." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which tense is used in the sentence?<br><b><i>\"He will be travelling to another city next week.\"</i></b>"],
+    "options": [
+      { "text": "Simple Future" },
+      { "text": "Future Continuous" },
+      { "text": "Present Continuous" },
+      { "text": "Past Continuous" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which tense is used in the sentence?<br><b><i>\"We will start the meeting after lunch.\"</i></b>"],
+    "options": [
+      { "text": "Simple Future" },
+      { "text": "Future Continuous" },
+      { "text": "Simple Past" },
+      { "text": "Present Continuous" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the following sentence using the correct option:<br><b><i>Despite intense questioning from reporters, the minister maintained an ______ expression, revealing nothing about the negotiations.</i></b>"],
+    "options": [
+      { "text": "assented" },
+      { "text": "exception" },
+      { "text": "inscrutable" },
+      { "text": "histrionics" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the word assented?"],
+    "options": [
+      { "text": "Reacted with exaggerated emotional behaviour" },
+      { "text": "Agreed or expressed approval of something" },
+      { "text": "Refused to obey an authority" },
+      { "text": "Made something difficult to understand" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Complete the sentence with the most suitable word:<br><b><i>When the actor realised the audience was unimpressed, his unnecessary ______ only made the scene appear more exaggerated and unrealistic.</i></b>"],
+    "options": [
+      { "text": "exception" },
+      { "text": "histrionics" },
+      { "text": "assented" },
+      { "text": "exemption" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["What is the meaning of the word exemption?"],
+    "options": [
+      { "text": "A situation where someone is freed from a rule or obligation" },
+      { "text": "A mysterious behaviour that cannot be understood" },
+      { "text": "A dramatic emotional performance" },
+      { "text": "An instance that differs from a general rule" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the sentence using the correct option:<br><b><i>Everyone was required to submit the assignment by Friday, with no ______ allowed for late submissions.</i></b>"],
+    "options": [
+      { "text": "exemption" },
+      { "text": "assented" },
+      { "text": "exception" },
+      { "text": "histrionics" }
+    ],
+    "answer": 2
+  }
+
+
+
+]
+
+
+
+
+    }
+  ]
+}
